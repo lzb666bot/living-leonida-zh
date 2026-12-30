@@ -38,12 +38,14 @@
 - `tools/make_ui_kit_cjk.py`：扫描翻译文本用字，生成 `scripts/lib/ui_kit_cjk*.png` 与 `ui_kit_cjk.luau`。字体默认读取 `C:\Windows\Fonts\NotoSansSC-VF.ttf`，可用环境变量 `CJK_FONT` 指定；需要 Python + Pillow。
 - `tools/cjk_item_chars.txt`：额外需要包含进图集的字符清单。
 
-## 署名与许可（WorldSmith）
+## 署名与许可
 
 - 洛可（Rocco，狗）的保镖/战斗逻辑移植自 **worldsmith by worldsmithh**（<https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI>，GPL-3.0-or-later，含其 NOTICE.md 的 GPL-3.0 第 7(b) 条署名附加条款）。
 - 游戏内署名：T 面板底部显示 `worldsmith by worldsmithh`（`scripts/lib/leonida_drive.luau`）。
 - 移植范围、修改声明与原始 NOTICE 文本见 [`NOTICE.md`](NOTICE.md)；GPL-3.0 许可证全文见 [`LICENSE-GPL-3.0.txt`](LICENSE-GPL-3.0.txt)。
 - 修改日期：2026-12-29 ~ 2026-12-30 移植/改写为 Luau 并接入 Living Leonida 脚本。
+- **Homestead**（作者 svnvs，<https://git.gtahub.st/seven/homestead>）：洛可的狗模型（`crm_dog_malinoisbelgian_m_00`，哈希 `0x9358E3A84ADD3C63`）与毛色哈希参考自 Homestead 的 `coats.tsv`。按 Homestead 的 LICENSE.md，本仓库**不包含 Homestead 的任何文件**；原先与 Homestead `pets/` 字节相同的 6 张头像（`rocco_01.jpg`~`rocco_06.jpg`）已从仓库移除（`crew_assets/outfits/` 下其余 Rocco 图片为作者自备）。如需这些外观图，请自行从 Homestead 获取或替换。
+- **PetMenu**（`donsmods-gta6/petmenu`，`PetMenu.cpp`）：洛可的跟随/乘车（ride along/follow/stay）逻辑参考并移植自该项目。
 
 ## 说明
 
