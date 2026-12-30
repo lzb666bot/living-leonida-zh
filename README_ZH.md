@@ -46,6 +46,7 @@
 - 修改日期：2026-12-29 ~ 2026-12-30 移植/改写为 Luau 并接入 Living Leonida 脚本。
 - **Homestead**（作者 svnvs，<https://git.gtahub.st/seven/homestead>）：洛可的狗模型（`crm_dog_malinoisbelgian_m_00`，哈希 `0x9358E3A84ADD3C63`）与毛色哈希参考自 Homestead 的 `coats.tsv`。按 Homestead 的 LICENSE.md，本仓库**不包含 Homestead 的任何文件**；原先与 Homestead `pets/` 字节相同的 6 张头像（`rocco_01.jpg`~`rocco_06.jpg`）已从仓库移除（`crew_assets/outfits/` 下其余 Rocco 图片为作者自备）。如需这些外观图，请自行从 Homestead 获取或替换。
 - **PetMenu**（`donsmods-gta6/petmenu`，`PetMenu.cpp`）：洛可的跟随/乘车（ride along/follow/stay）逻辑参考并移植自该项目。
+- **GTA Wiki**：Rocco 的头像图片（`scripts/crew_assets/rocco_face*.png/jpg`）来自 [GTA Wiki — Rocco (dog)](https://gta.wiki/w/Rocco_(dog))（本站内容按 CC BY-NC-SA 3.0 共享；游戏画面版权归 Rockstar Games 所有），仅作非商业的角色头像展示，如版权方要求将移除。
 
 ## 说明
 
