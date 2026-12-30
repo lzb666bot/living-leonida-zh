@@ -20,6 +20,11 @@
 
 - `scripts/crew.luau` 中洛可的跟随、乘车（ride along / follow / stay）等逻辑参考并移植自 **PetMenu**（`donsmods-gta6/petmenu`，`PetMenu.cpp`）。其许可条款未在本仓库核对，如原项目有署名/许可要求，以原项目为准。
 
+## GTA Wiki（Rocco 头像图片来源）
+
+- Rocco 的头像图片（`scripts/crew_assets/rocco_face.png`、`rocco_face.jpg`、`rocco_face2.png`、`rocco_face2.jpg`）来源：GTA Wiki — Rocco (dog)，<https://gta.wiki/w/Rocco_(dog)>。
+- GTA Wiki 内容按 **CC BY-NC-SA 3.0** 共享；其中的游戏画面/截图版权归 Rockstar Games 所有。本仓库仅作非商业用途展示角色头像；若原版权方或 Wiki 要求，将移除这些图片。
+
 ## worldsmith attribution notice（原文保留）
 
 worldsmith (this menu, its features, its loader, its installer scripts, and the addresses, signatures
