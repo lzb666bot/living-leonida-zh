@@ -9,6 +9,17 @@
 - 修改声明：相对于 worldsmith 原始代码，本仓库进行了移植/改写并入 Living Leonida 的 Luau 脚本（2026-12-29 起），按 GPL-3.0 第 5(a) 条注明修改及日期。
 - 仓库其余部分（Living Leonida 0.10.0 的汉化与改动增量）基于原作者 Living Leonida 0.10.0，版权归原作者；本仓库以增量补丁形式分享，不改变其原有许可状态；worldsmith 派生部分适用上述 GPL-3.0-or-later 及其 NOTICE.md 附加署名条款。
 
+## Homestead（洛可狗模型/毛色参考）
+
+- 洛可（Rocco）的狗模型为游戏原生比利时马林诺斯 `crm_dog_malinoisbelgian_m_00`（模型哈希 `0x9358E3A84ADD3C63`），毛色哈希参考自 **Homestead** 的 `coats.tsv`。
+- Homestead：Copyright (c) 2026 svnvs，<https://git.gtahub.st/seven/homestead>，许可见其 `LICENSE.md`。其许可要求"把 Homestead 或其任何文件（改动或未改动、单独或打包）上传/镜像/转发到别处"须事先取得书面许可。
+- 本仓库**不包含 Homestead 的任何文件**；原先与 Homestead `pets/9358e3a84add3c63-*.jpg` 字节相同的 6 张图片（`download` 已从本仓库移除，`scripts/crew_assets/outfits/rocco_01.jpg`~`rocco_06.jpg` 不再提供）。其余 Rocco 图片与素材由本仓库作者自行准备。
+- 如需这些外观图，请从 Homestead 官方页面获取，或自行拍摄/替换。
+
+## PetMenu（洛可跟随/乘车逻辑参考）
+
+- `scripts/crew.luau` 中洛可的跟随、乘车（ride along / follow / stay）等逻辑参考并移植自 **PetMenu**（`donsmods-gta6/petmenu`，`PetMenu.cpp`）。其许可条款未在本仓库核对，如原项目有署名/许可要求，以原项目为准。
+
 ## worldsmith attribution notice（原文保留）
 
 worldsmith (this menu, its features, its loader, its installer scripts, and the addresses, signatures
